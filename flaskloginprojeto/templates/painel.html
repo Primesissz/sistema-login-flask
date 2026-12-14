@@ -1,0 +1,7 @@
+{% extends "base.html" %}
+{% block titulo %}Painel{% endblock %}
+{% block cabecalho %}Olá, {{ nome }}!{% endblock %}
+{% block conteudo %}
+<p class="boas-vindas">Você entrou no sistema com sucesso.</p>
+<a class="botao-link" href="{{ url_for('sair') }}">Sair da conta</a>
+{% endblock %}

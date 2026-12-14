@@ -1,0 +1,15 @@
+{% extends "base.html" %}
+{% block titulo %}Cadastro{% endblock %}
+{% block cabecalho %}Criar conta{% endblock %}
+{% block conteudo %}
+<form method="POST">
+  <label for="nome">Nome</label>
+  <input id="nome" type="text" name="nome" placeholder="Seu nome" required>
+  <label for="email">E-mail</label>
+  <input id="email" type="email" name="email" placeholder="seuemail@exemplo.com" required>
+  <label for="senha">Senha</label>
+  <input id="senha" type="password" name="senha" placeholder="Mínimo de 8 caracteres" minlength="8" required>
+  <button type="submit">Cadastrar</button>
+</form>
+<p class="rodape">Já tem uma conta? <a href="{{ url_for('login') }}">Faça login</a></p>
+{% endblock %}
